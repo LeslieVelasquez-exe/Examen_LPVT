@@ -1,0 +1,9 @@
+CREATE DATABASE restaurante;
+USE restaurante;
+
+CREATE TABLE Platos(
+	ID INT AUTO_INCREMENT NOT NULL PRIMARY KEY,
+    Nombre VARCHAR(100) NOT NULL
+);
+
+SELECT * FROM Platos;
